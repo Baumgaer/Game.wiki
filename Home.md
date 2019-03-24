@@ -20,4 +20,4 @@ The focus in this game should be on:
 - Trading with other players and even individual monsters
 - Trading among the monsters itself
 
-and way more which can be read in the WIKI
+and way more.
